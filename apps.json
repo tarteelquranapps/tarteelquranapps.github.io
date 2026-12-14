@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-14",
   "adConfig": {
     "MIN_SECONDS_BETWEEN_INTERSTITIALS": 20,
     "SESSION_WARMUP_SECONDS": 0,
@@ -33,7 +33,7 @@
         "minCompletedSurahs": 2,
         "minListenMinutes": 5,
         "sessionWarmupSeconds": 0,
-        "interstitialCooldownSeconds": 30,
+        "interstitialCooldownSeconds": 45,
         "minBackgroundDurationSeconds": 20,
         "appOpenCooldownSeconds": 0,
         "inlineAdInterval": 8
