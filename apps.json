@@ -33,7 +33,7 @@
         "minCompletedSurahs": 2,
         "minListenMinutes": 5,
         "sessionWarmupSeconds": 0,
-        "interstitialCooldownSeconds": 20,
+        "interstitialCooldownSeconds": 30,
         "minBackgroundDurationSeconds": 20,
         "appOpenCooldownSeconds": 0,
         "inlineAdInterval": 8
