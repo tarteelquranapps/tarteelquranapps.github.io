@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "adConfig": {
     "MIN_SECONDS_BETWEEN_INTERSTITIALS": 20,
     "SESSION_WARMUP_SECONDS": 0,
@@ -73,7 +73,20 @@
       "icon": "https://tarteelquranapps.github.io/icons/alminshawi.png",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.tarteelapps.alminshawi",
       "featured": false,
-      "order": 3
+      "order": 3,
+      "adConfig": {
+        "enabled": true,
+        "appOpenEnabled": true,
+        "interstitialEnabled": true,
+        "inlineAdsEnabled": true,
+        "minCompletedSurahs": 2,
+        "minListenMinutes": 5,
+        "sessionWarmupSeconds": 0,
+        "interstitialCooldownSeconds": 45,
+        "minBackgroundDurationSeconds": 20,
+        "appOpenCooldownSeconds": 0,
+        "inlineAdInterval": 8
+      }
     }
   ]
 }
