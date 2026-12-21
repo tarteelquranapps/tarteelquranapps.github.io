@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-21",
   "adConfig": {
     "MIN_SECONDS_BETWEEN_INTERSTITIALS": 20,
     "SESSION_WARMUP_SECONDS": 0,
@@ -29,11 +29,14 @@
         "enabled": true,
         "appOpenEnabled": true,
         "interstitialEnabled": true,
+        "surahTransitionEnabled": true,
         "inlineAdsEnabled": true,
         "minCompletedSurahs": 2,
         "minListenMinutes": 5,
         "sessionWarmupSeconds": 0,
         "interstitialCooldownSeconds": 45,
+        "surahTransitionCooldownSeconds": 300,
+        "surahTransitionMinSurahs": 3,
         "minBackgroundDurationSeconds": 20,
         "appOpenCooldownSeconds": 0,
         "inlineAdInterval": 8
