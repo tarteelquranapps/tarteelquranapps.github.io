@@ -35,8 +35,8 @@
         "minListenMinutes": 5,
         "sessionWarmupSeconds": 0,
         "interstitialCooldownSeconds": 45,
-        "surahTransitionCooldownSeconds": 300,
-        "surahTransitionMinSurahs": 3,
+        "surahTransitionCooldownSeconds": 600,
+        "surahTransitionMinSurahs": 2,
         "minBackgroundDurationSeconds": 20,
         "appOpenCooldownSeconds": 0,
         "inlineAdInterval": 8
